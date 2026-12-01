@@ -26,7 +26,7 @@ The data files are not included in this repository. **Download them and upload t
 1. Download the three files from the links above. If the BLS download is a zip file, unzip it first.
 2. Open the notebook with the Colab badge above.
 3. In Colab, open the **Files** panel on the left and upload all three files, keeping the file names exactly as listed.
-4. Choose **Runtime > Run all**.
+4. Choose **Runtime and then Run all**.
 
 Colab removes uploaded files when the session ends, so upload them again in a new session.
 
